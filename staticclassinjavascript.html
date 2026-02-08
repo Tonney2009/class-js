@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="details"></p>
+    <p id="greetings"></p>
+    <script>
+      class student {
+        constructor(name) {
+          this.studentName = name;
+        }
+        present() {
+          return "My name is " + this.studentName;
+        }
+        static hello() {
+          return "Hello everyone!";
+        }
+      }
+      class grade extends student {
+        constructor(name, grade) {
+          super(name);
+          this.studentGrade = grade;
+        }
+        show() {
+          return this.present() + "," + from + " +this.studentGrade;";
+        }
+      }
+      let mystudent = new grade("Tina", "Grade 6");
+      document.getElementById("details").innerHTML = mystudent.show();
+      document.getElementById("greetings").innerHTML = student.hello();
+    </script>
+  </body>
+</html>
